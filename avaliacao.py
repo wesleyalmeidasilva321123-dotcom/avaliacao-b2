@@ -1,2 +1,2 @@
-print("O Sistema de Avaliacao sem melhorias")
+print("Melhoria do Sistema de Avaliacao")
 print("Eu sou Wesley, e amo estudar TI")
